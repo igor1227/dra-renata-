@@ -1,0 +1,645 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dra. Renata Campos Teixeira | Dentista no Belvedere, BH</title>
+    <meta
+      name="description"
+      content="Atendimento odontológico individualizado em Clínica Geral, Estética e Cirurgia Oral no Belvedere, BH. Agende sua primeira consulta gratuita."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Dra. Renata Campos Teixeira" />
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Dra. Renata Campos Teixeira" />
+    <meta property="og:title" content="Dra. Renata Campos Teixeira | Dentista no Belvedere, BH" />
+    <meta
+      property="og:description"
+      content="Atendimento odontológico individualizado em Clínica Geral, Estética e Cirurgia Oral no Belvedere, Belo Horizonte/MG. Agende sua primeira consulta gratuita."
+    />
+    <meta property="og:image" content="https://i.imgur.com/KH4DRBn.png" />
+    <meta property="og:image:alt" content="Dra. Renata Campos Teixeira, Cirurgiã-Dentista" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Dra. Renata Campos Teixeira | Dentista no Belvedere, BH" />
+    <meta
+      name="twitter:description"
+      content="Atendimento odontológico individualizado em Clínica Geral, Estética e Cirurgia Oral no Belvedere, BH."
+    />
+    <meta name="twitter:image" content="https://i.imgur.com/KH4DRBn.png" />
+    <meta name="theme-color" content="#FFFFFF" />
+
+    <!-- Dados Estruturados Schema.org (SEO) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Dentist",
+        "name": "Dra. Renata Campos Teixeira",
+        "description": "Cirurgiã-Dentista com atuação em Clínica Geral, Estética e Cirurgia Oral, e pós-graduanda em Implantodontia. Atendimento particular individualizado no Belvedere, Belo Horizonte/MG.",
+        "image": "https://i.imgur.com/KH4DRBn.png",
+        "medicalSpecialty": [
+          "Clínica Geral",
+          "Estética",
+          "Cirurgia Oral"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Belo Horizonte",
+          "addressRegion": "MG",
+          "addressCountry": "BR"
+        },
+        "areaServed": {
+          "@type": "Place",
+          "name": "Belvedere, Belo Horizonte - MG"
+        },
+        "sameAs": [
+          "https://www.instagram.com/drarenatacteixeira/",
+          "https://api.whatsapp.com/send/?phone=%2B55031998332990&text&type=phone_number&app_absent=0"
+        ]
+      }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
+
+    <!-- Topo Editorial com Lista de Tópicos -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#inicio" class="header-brand">Dra. Renata Campos Teixeira</a>
+
+        <nav class="header-nav" aria-label="Tópicos da página">
+          <ul class="nav-list">
+            <li><a href="#sobre" class="nav-link">Sobre</a></li>
+            <li><a href="#resultados" class="nav-link">Resultados</a></li>
+            <li><a href="#diferenciais" class="nav-link">Diferenciais</a></li>
+            <li><a href="#consulta" class="nav-link">Primeira consulta</a></li>
+            <li><a href="#atuacao" class="nav-link">Atuação</a></li>
+            <li><a href="#localizacao" class="nav-link">Localização</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <a
+            href="https://api.whatsapp.com/send/?phone=%2B55031998332990&text&type=phone_number&app_absent=0"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="header-cta"
+          >
+            Agendar consulta
+          </a>
+          <button
+            type="button"
+            id="mobile-menu-toggle"
+            class="mobile-menu-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-topic-drawer"
+            aria-label="Abrir lista de tópicos"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="17" x2="20" y2="17" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Lista de Tópicos Mobile -->
+      <div id="mobile-topic-drawer" class="mobile-drawer" hidden>
+        <nav class="container" aria-label="Tópicos da página (mobile)">
+          <ul class="mobile-nav-list">
+            <li><a href="#sobre" class="mobile-nav-link">Sobre a Dra. Renata</a></li>
+            <li><a href="#resultados" class="mobile-nav-link">Resultados reais</a></li>
+            <li><a href="#diferenciais" class="mobile-nav-link">Por que confiar</a></li>
+            <li><a href="#consulta" class="mobile-nav-link">Como funciona a consulta</a></li>
+            <li><a href="#atuacao" class="mobile-nav-link">Atuação profissional</a></li>
+            <li><a href="#localizacao" class="mobile-nav-link">Localização</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="conteudo-principal">
+      <!-- SEÇÃO 01 — HERO -->
+      <section id="inicio" class="hero" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-media">
+            <figure class="hero-frame">
+              <img
+                src="https://i.imgur.com/KH4DRBn.png"
+                alt="Dra. Renata Campos Teixeira, Cirurgiã-Dentista em Belo Horizonte"
+                class="hero-img"
+                fetchpriority="high"
+                decoding="async"
+                referrerpolicy="no-referrer"
+              />
+            </figure>
+          </div>
+
+          <div class="hero-content">
+            <p class="hero-kicker">
+              <span>Dra. Renata Campos Teixeira</span>
+              <span aria-hidden="true">·</span>
+              <span>Cirurgiã-Dentista</span>
+              <span aria-hidden="true">·</span>
+              <span>Belvedere, BH</span>
+            </p>
+            <h1 id="hero-title" class="hero-title">
+              Seu sorriso merece um cuidado que respeita suas necessidades e valoriza sua individualidade.
+            </h1>
+            <p class="hero-subtitle">
+              Ofereço atendimento odontológico com olhar individualizado, atuando em Clínica Geral, Estética e Cirurgia Oral, com foco em compreender suas necessidades e planejar seu cuidado.
+            </p>
+            <div class="hero-cta-group">
+              <a
+                href="https://api.whatsapp.com/send/?phone=%2B55031998332990&text&type=phone_number&app_absent=0"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                </svg>
+                <span>Agendar primeira consulta gratuita no WhatsApp</span>
+              </a>
+              <p class="cta-microtext">Resposta rápida • Sem compromisso</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SEÇÃO 02 — QUEM SOU EU -->
+      <section id="sobre" class="section section-beige" aria-labelledby="about-title">
+        <div class="container about-grid">
+          <div class="about-media" data-reveal>
+            <figure class="editorial-frame">
+              <img
+                src="https://i.imgur.com/HDKQWbr.png"
+                alt="Dra. Renata Campos Teixeira realizando atendimento odontológico"
+                class="editorial-img"
+                loading="lazy"
+                decoding="async"
+                referrerpolicy="no-referrer"
+              />
+            </figure>
+          </div>
+
+          <div class="about-content" data-reveal>
+            <p class="section-eyebrow">Apresentação</p>
+            <h2 id="about-title" class="section-title">
+              Muito prazer, sou a Dra. Renata Campos Teixeira.
+            </h2>
+            <div class="about-prose">
+              <p>
+                Acredito que cuidar de um sorriso começa muito antes de qualquer procedimento: começa na escuta atenta e no respeito ao que cada pessoa busca e precisa.
+              </p>
+              <p>
+                Atuo como Cirurgiã-Dentista em consultório particular no Belvedere, em Belo Horizonte, dedicando meu trabalho às áreas de Clínica Geral, Estética e Cirurgia Oral. Atualmente, sigo em formação contínua como pós-graduanda em Implantodontia, buscando aprofundar meu conhecimento para oferecer um cuidado cada vez mais completo e bem planejado.
+              </p>
+              <p>
+                Cada atendimento é conduzido de forma individualizada, dedicando o tempo necessário para compreender suas dúvidas, avaliar suas necessidades e construir junto com você o melhor caminho para a saúde e a harmonia do seu sorriso.
+              </p>
+            </div>
+
+            <ul class="about-list" aria-label="Pilares de atuação">
+              <li>
+                <span class="list-index">01</span>
+                <span>Atuação em Clínica Geral, Estética e Cirurgia Oral</span>
+              </li>
+              <li>
+                <span class="list-index">02</span>
+                <span>Pós-graduanda em Implantodontia em atualização contínua</span>
+              </li>
+              <li>
+                <span class="list-index">03</span>
+                <span>Atendimento individualizado e escuta atenta às suas necessidades</span>
+              </li>
+              <li>
+                <span class="list-index">04</span>
+                <span>Consultório particular no Belvedere, Belo Horizonte/MG</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- SEÇÃO 03 — RESULTADOS REAIS -->
+      <section id="resultados" class="section section-white" aria-labelledby="gallery-title">
+        <div class="container">
+          <div class="section-header" data-reveal>
+            <p class="section-eyebrow">Provas Visuais</p>
+            <h2 id="gallery-title" class="section-title">
+              Cada sorriso merece atenção individual.
+            </h2>
+            <p class="section-subtitle">
+              Conheça alguns dos trabalhos e resultados apresentados nesta galeria.
+            </p>
+          </div>
+
+          <div id="gallery-grid" class="gallery-grid" role="list" aria-label="Galeria de trabalhos e resultados">
+            <!-- Fotos renderizadas juntas e compactas via script.js -->
+          </div>
+
+          <p class="gallery-disclaimer">
+            Os resultados podem variar de pessoa para pessoa.
+          </p>
+        </div>
+      </section>
+
+      <!-- SEÇÃO 04 — POR QUE CONFIAR NO MEU TRABALHO? -->
+      <section id="diferenciais" class="section section-beige" aria-labelledby="pillars-title">
+        <div class="container">
+          <div class="section-header" data-reveal>
+            <p class="section-eyebrow">Compromisso Profissional</p>
+            <h2 id="pillars-title" class="section-title">
+              Um cuidado que começa pela atenção a você.
+            </h2>
+          </div>
+
+          <div class="pillars-grid">
+            <article class="pillar-card" data-reveal>
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z" />
+                  <circle cx="12" cy="12" r="2.5" />
+                </svg>
+              </div>
+              <h3 class="pillar-title">Olhar individualizado</h3>
+              <p class="pillar-text">
+                Atenção dedicada às particularidades, expectativas e necessidades de cada paciente.
+              </p>
+            </article>
+
+            <article class="pillar-card" data-reveal>
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M12 7v10" />
+                  <path d="M8 12h8" />
+                </svg>
+              </div>
+              <h3 class="pillar-title">Clínica Geral</h3>
+              <p class="pillar-text">
+                Atuação em cuidados odontológicos gerais voltados à saúde e manutenção bucal.
+              </p>
+            </article>
+
+            <article class="pillar-card" data-reveal>
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3l2.1 5.9L20 11l-5.9 2.1L12 19l-2.1-5.9L4 11l5.9-2.1L12 3z" />
+                </svg>
+              </div>
+              <h3 class="pillar-title">Estética</h3>
+              <p class="pillar-text">
+                Atenção dedicada à estética, naturalidade e harmonia de cada sorriso.
+              </p>
+            </article>
+
+            <article class="pillar-card" data-reveal>
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" />
+                </svg>
+              </div>
+              <h3 class="pillar-title">Cirurgia Oral</h3>
+              <p class="pillar-text">
+                Atuação na área de cirurgia oral com cuidado criterioso e planejamento adequado.
+              </p>
+            </article>
+
+            <article class="pillar-card" data-reveal>
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+                </svg>
+              </div>
+              <h3 class="pillar-title">Atualização profissional</h3>
+              <p class="pillar-text">
+                Formação contínua com pós-graduação em andamento em Implantodontia.
+              </p>
+            </article>
+
+            <article class="pillar-card" data-reveal>
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="16" rx="2" />
+                  <path d="M7 9h10" />
+                  <path d="M7 13h6" />
+                </svg>
+              </div>
+              <h3 class="pillar-title">Planejamento do cuidado</h3>
+              <p class="pillar-text">
+                Abordagem clara e estruturada que considera suas necessidades individuais.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SEÇÃO 05 — CTA INTERMEDIÁRIO -->
+      <section class="section section-white" aria-labelledby="mid-cta-title">
+        <div class="container">
+          <div class="cta-panel" data-reveal>
+            <p class="section-eyebrow">Primeiro Contato</p>
+            <h2 id="mid-cta-title" class="cta-panel-title">
+              Que tal dar o primeiro passo para cuidar do seu sorriso?
+            </h2>
+            <p class="cta-panel-text">
+              Entre em contato pelo WhatsApp e agende sua primeira consulta gratuita. Será uma oportunidade para conversar sobre suas necessidades e conhecer as possibilidades de cuidado odontológico.
+            </p>
+            <div class="cta-panel-action">
+              <a
+                href="https://api.whatsapp.com/send/?phone=%2B55031998332990&text&type=phone_number&app_absent=0"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                </svg>
+                <span>Agendar minha primeira consulta gratuita</span>
+              </a>
+              <p class="cta-microtext">Resposta rápida • Sem compromisso</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SEÇÃO 06 — COMO FUNCIONA A PRIMEIRA CONSULTA? -->
+      <section id="consulta" class="section section-beige" aria-labelledby="steps-title">
+        <div class="container">
+          <div class="section-header" data-reveal>
+            <p class="section-eyebrow">Jornada do Atendimento</p>
+            <h2 id="steps-title" class="section-title">
+              Começar é mais simples do que você imagina.
+            </h2>
+            <p class="steps-highlight">
+              Primeira consulta gratuita e sem compromisso.
+            </p>
+          </div>
+
+          <ol class="steps-grid">
+            <li class="step-card" data-reveal>
+              <div class="step-header">
+                <span class="step-number">01</span>
+                <span class="step-line" aria-hidden="true"></span>
+              </div>
+              <h3 class="step-title">Entre em contato</h3>
+              <p class="step-text">
+                Clique no botão e fale diretamente pelo WhatsApp.
+              </p>
+            </li>
+
+            <li class="step-card" data-reveal>
+              <div class="step-header">
+                <span class="step-number">02</span>
+                <span class="step-line" aria-hidden="true"></span>
+              </div>
+              <h3 class="step-title">Agende seu horário</h3>
+              <p class="step-text">
+                Combine o melhor horário para seu atendimento.
+              </p>
+            </li>
+
+            <li class="step-card" data-reveal>
+              <div class="step-header">
+                <span class="step-number">03</span>
+                <span class="step-line" aria-hidden="true"></span>
+              </div>
+              <h3 class="step-title">Faça sua avaliação</h3>
+              <p class="step-text">
+                Tenha um primeiro contato para conversar sobre suas necessidades e conhecer as possibilidades de cuidado.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- SEÇÃO 07 — MAIS SOBRE A RENATA (SEM REPETIÇÃO DE FOTOS) -->
+      <section id="atuacao" class="section section-white" aria-labelledby="backstage-title">
+        <div class="container backstage-layout">
+          <div class="backstage-media-col" data-reveal>
+            <figure class="editorial-frame">
+              <img
+                src="https://i.imgur.com/z5NcP7H.png"
+                alt="Dra. Renata Campos Teixeira preparando atendimento em consultório"
+                class="editorial-img"
+                loading="lazy"
+                decoding="async"
+                referrerpolicy="no-referrer"
+              />
+            </figure>
+          </div>
+
+          <div class="backstage-content-col" data-reveal>
+            <p class="section-eyebrow">Bastidores e Dedicação</p>
+            <h2 id="backstage-title" class="section-title">
+              Conheça um pouco mais sobre minha atuação.
+            </h2>
+            <p class="backstage-text">
+              Cada atendimento começa na preparação cuidadosa e no olhar atento a cada detalhe. Do planejamento em Clínica Geral, Estética e Cirurgia Oral à atualização constante na pós-graduação em Implantodontia, meu propósito é oferecer um ambiente sereno, claro e acolhedor para que você se sinta seguro em cada etapa.
+            </p>
+
+            <!-- Localização aprimorada e integrada -->
+            <div id="localizacao" class="location-card">
+              <div class="location-card-head">
+                <svg class="location-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                <span class="location-eyebrow">Localização do Atendimento</span>
+              </div>
+
+              <div class="location-details">
+                <p class="location-primary">Belvedere · Belo Horizonte / MG</p>
+                <p class="location-secondary">
+                  Consultório particular com atendimento individualizado mediante horário agendado.
+                </p>
+              </div>
+
+              <a
+                href="https://api.whatsapp.com/send/?phone=%2B55031998332990&text&type=phone_number&app_absent=0"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="location-link"
+              >
+                <span>Solicitar orientações e agendar pelo WhatsApp</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SEÇÃO 08 — CTA FINAL (MINIMALISTA EM BEGE CLARO E BRANCO) -->
+      <section class="section section-beige final-cta" aria-labelledby="final-cta-title">
+        <div class="container">
+          <div class="final-cta-card" data-reveal>
+            <p class="section-eyebrow">Agendamento</p>
+            <h2 id="final-cta-title" class="final-cta-title">
+              Seu cuidado começa com uma boa conversa.
+            </h2>
+            <p class="final-cta-text">
+              Agende sua primeira consulta gratuita e dê o primeiro passo para cuidar da sua saúde e do seu sorriso.
+            </p>
+            <div class="final-cta-action">
+              <a
+                href="https://api.whatsapp.com/send/?phone=%2B55031998332990&text&type=phone_number&app_absent=0"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                </svg>
+                <span>Agendar primeira consulta gratuita pelo WhatsApp</span>
+              </a>
+              <p class="cta-microtext">Resposta rápida • Sem compromisso</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- SEÇÃO 09 — RODAPÉ -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-identity">
+          <p class="footer-name">Dra. Renata Campos Teixeira</p>
+          <p class="footer-details">
+            <span>Cirurgiã-Dentista</span>
+            <span aria-hidden="true">·</span>
+            <span>Clínica Geral, Estética e Cirurgia Oral</span>
+          </p>
+          <p class="footer-details">
+            <span>Pós-graduanda em Implantodontia</span>
+            <span aria-hidden="true">·</span>
+            <span>Belvedere, Belo Horizonte/MG (Consultório particular)</span>
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <a
+            href="https://api.whatsapp.com/send/?phone=%2B55031998332990&text&type=phone_number&app_absent=0"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-link"
+          >
+            <svg class="footer-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+            </svg>
+            <span>WhatsApp</span>
+          </a>
+          <a
+            href="https://www.instagram.com/drarenatacteixeira/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-link"
+          >
+            <svg class="footer-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+            </svg>
+            <span>Instagram</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p class="footer-copy">© 2026 Dra. Renata Campos Teixeira.</p>
+      </div>
+    </footer>
+
+    <!-- Ícone Verde do WhatsApp no Canto Inferior Direito -->
+    <a
+      href="https://api.whatsapp.com/send/?phone=%2B55031998332990&text&type=phone_number&app_absent=0"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="whatsapp-fab"
+      aria-label="Falar pelo WhatsApp e agendar primeira consulta gratuita"
+      title="Agendar pelo WhatsApp"
+    >
+      <svg width="30" height="30" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+        <path d="M16.004 2.667C8.64 2.667 2.667 8.64 2.667 16c0 2.345.612 4.634 1.773 6.652L2.56 29.44l6.944-1.821A13.27 13.27 0 0 0 16.004 29.333c7.363 0 13.333-5.973 13.333-13.333S23.367 2.667 16.004 2.667zm7.775 18.812c-.327.92-1.903 1.76-2.641 1.872-.676.103-1.531.147-2.473-.153-.571-.182-1.304-.425-2.244-.832-3.949-1.706-6.528-5.68-6.725-5.943-.197-.263-1.607-2.139-1.607-4.081 0-1.942 1.018-2.897 1.379-3.292.361-.395.788-.494 1.051-.494.263 0 .525.002.755.014.242.012.567-.092.887.676.327.788 1.117 2.728 1.215 2.926.098.197.164.427.033.69-.131.263-.197.427-.394.657-.197.23-.414.513-.591.69-.197.197-.402.41-.173.805.23.395 1.02 1.683 2.19 2.726 1.504 1.342 2.771 1.758 3.165 1.955.394.197.624.164.854-.099.23-.263.985-1.15 1.248-1.544.263-.395.525-.329.887-.197.361.131 2.299 1.084 2.693 1.281.394.197.657.296.755.46.099.164.099.952-.228 1.872z" />
+      </svg>
+    </a>
+
+    <!-- Lightbox em Tela Cheia -->
+    <div
+      id="lightbox"
+      class="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Visualização ampliada da galeria"
+      hidden
+    >
+      <div class="lightbox-backdrop" data-lightbox-close></div>
+
+      <div class="lightbox-shell">
+        <div class="lightbox-topbar">
+          <div class="lightbox-meta">
+            <span id="lightbox-counter" class="lightbox-counter">1 / 6</span>
+          </div>
+          <button
+            type="button"
+            id="lightbox-close"
+            class="lightbox-close"
+            aria-label="Fechar visualização"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="lightbox-stage">
+          <button
+            type="button"
+            id="lightbox-prev"
+            class="lightbox-nav lightbox-prev"
+            aria-label="Imagem anterior"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6" />
+            </svg>
+          </button>
+
+          <figure class="lightbox-figure">
+            <img id="lightbox-img" src="" alt="" class="lightbox-img" referrerpolicy="no-referrer" />
+          </figure>
+
+          <button
+            type="button"
+            id="lightbox-next"
+            class="lightbox-nav lightbox-next"
+            aria-label="Próxima imagem"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>
